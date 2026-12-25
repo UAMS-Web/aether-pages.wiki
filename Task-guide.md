@@ -11,4 +11,4 @@ The add-on adds its views folder after the site's, so a view present in both pla
 
 ## Reference
 
-*   [Reference](Reference): the ten views and the view lookup order.
+*   [Reference](Reference): the six views and the view lookup order.
